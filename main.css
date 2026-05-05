@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Aria
+    }
+body {
+    background: #f5f0fa;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #e0c3fc;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-auto-rows: auto;
+    background: white;
+    min-height: 100vh;
+}
+
+.contenedor section {
+    padding: 12px 15px;
+    margin-bottom: 6px;
+}
+
+.contenedor section:nth-child(odd) {
+    background: #7b2cbf;
+    color: white;
+}
+
+.contenedor section:nth-child(even) {
+    background: white;
+    color: black;
+}
+
+.contenedor section:nth-child(odd) h2 {
+    background: #e0c3fc;
+    color: black;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.contenedor section:nth-child(even) h2 {
+    border-bottom: 2px solid #9d4edd;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+ul li a {
+    color: black;
+    text-decoration: none;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.github {
+    text-align: center;
+}
+
+.github a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold; 
+}
+
+.github a:hover{
+    transform: translate(-5px);
+    color: #e0c3fc;
+}
+
+ul li a:hover {
+    color: #9d4edd;
+}
+
+.contenedor p {
+    color: black;
+}
+ .contenedor li{
+    color: black;
+ }
+
+ .contenedor h2 {
+    font-size: 18px;
+    padding: 10px 15px;
+    display: inline-block;
+    border-radius: 12px;
+    background: #e0c3fc;
+    color: black;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.contenedor h2:hover {
+    transform: scale(1.05);
+}
